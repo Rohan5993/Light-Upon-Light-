@@ -414,9 +414,15 @@ export default function HomePage() {
               className="w-full h-full object-cover object-[center_40%] [image-rendering:auto]"
             />
           </picture>
+          {/* Mobile / tablet: full black wash for readable copy */}
           <div
             aria-hidden
-            className="absolute inset-0 pointer-events-none"
+            className="absolute inset-0 pointer-events-none bg-black/55 lg:hidden"
+          />
+          {/* Desktop: left-side blur + black wash */}
+          <div
+            aria-hidden
+            className="absolute inset-0 pointer-events-none hidden lg:block"
             style={{
               WebkitMaskImage:
                 "linear-gradient(to right, #000 0%, #000 35%, rgba(0,0,0,0.55) 48%, transparent 60%)",
@@ -436,10 +442,9 @@ export default function HomePage() {
               />
             </picture>
           </div>
-          {/* Black overlay just above the blur — ends at 55% */}
           <div
             aria-hidden
-            className="absolute inset-0 pointer-events-none bg-black/65"
+            className="absolute inset-0 pointer-events-none bg-black/65 hidden lg:block"
             style={{
               WebkitMaskImage:
                 "linear-gradient(to right, #000 0%, #000 32%, rgba(0,0,0,0.55) 45%, transparent 55%)",
@@ -449,19 +454,19 @@ export default function HomePage() {
           />
         </div>
 
-        {/* Hero Content */}
-        <main className="relative z-10 px-4 sm:px-6 md:px-16 flex-1 flex flex-col justify-center max-w-7xl pt-6 sm:pt-8 pb-12 md:pt-0 md:pb-0">
+        {/* Hero Content — padding matches header so copy aligns with logo */}
+        <main className="relative z-10 px-3 sm:px-6 md:px-10 lg:px-16 flex-1 flex flex-col justify-center w-full max-w-7xl mx-auto pt-4 sm:pt-6 pb-10 md:pt-0 md:pb-0">
           <div className="relative max-w-4xl">
             <div className="relative">
-              <h1 className="text-[32px] sm:text-[40px] md:text-[48px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-1 mb-4 sm:mb-5 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
+              <h1 className="text-[22px] sm:text-[28px] md:text-[36px] lg:text-[48px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-3 sm:mb-4 lg:mb-5 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
                 <span className="block">Their Light</span>
                 <span className="block">Is Already There.</span>
                 <span className="block">Help Us Make It Shine.</span>
               </h1>
-              <p className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F5E8A8]/90 mb-1.5 drop-shadow-[0_1px_4px_rgba(0,0,0,0.25)]">
+              <p className="text-[9px] sm:text-[10px] md:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F5E8A8]/90 mb-1 sm:mb-1.5 drop-shadow-[0_1px_4px_rgba(0,0,0,0.25)]">
                 Our Mission
               </p>
-              <p className="text-base md:text-xl text-white leading-[1.75] md:leading-[1.8] mb-5 md:mb-6 max-w-2xl font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
+              <p className="text-sm sm:text-[15px] md:text-base lg:text-xl text-white leading-[1.65] sm:leading-[1.75] md:leading-[1.8] mb-4 sm:mb-5 md:mb-6 max-w-2xl font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
                 We exist to help differently-abled people through advocacy, accessibility, and equality while changing society&apos;s perceptions through education.
               </p>
 
@@ -477,7 +482,7 @@ export default function HomePage() {
                   </div>
                 </Link>
               </div>
-              <p className="mt-5 text-sm md:text-base text-white/95 font-medium max-w-2xl drop-shadow-[0_1px_6px_rgba(0,0,0,0.28)]">
+              <p className="mt-4 sm:mt-5 text-xs sm:text-sm md:text-base text-white/95 font-medium max-w-2xl drop-shadow-[0_1px_6px_rgba(0,0,0,0.28)]">
                 Your generosity creates real access, greater opportunity, and lasting change.
               </p>
             </div>

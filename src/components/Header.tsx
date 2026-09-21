@@ -82,13 +82,13 @@ export default function Header({ variant = "light" }: HeaderProps) {
       <div
         className={
           !isDark
-            ? "h-20 sm:h-24 lg:h-[160px]"
-            : "h-20 sm:h-24 lg:h-[128px]"
+            ? "h-16 sm:h-[4.5rem] lg:h-[160px]"
+            : "h-16 sm:h-[4.5rem] lg:h-[128px]"
         }
         aria-hidden="true"
       />
       <header
-        className={`fixed top-0 left-0 w-full z-50 pointer-events-none h-20 sm:h-24 lg:h-auto px-3 sm:px-6 md:px-10 lg:px-16 lg:py-0 lg:pt-[16px] flex items-center ${
+        className={`fixed top-0 left-0 w-full z-50 pointer-events-none h-16 sm:h-[4.5rem] lg:h-auto px-3 sm:px-6 md:px-10 lg:px-16 lg:py-0 lg:pt-[16px] flex items-center ${
           useLightChrome ? mobileHeaderGlass : "bg-transparent border-b-0 shadow-none"
         } lg:bg-transparent lg:backdrop-blur-none lg:backdrop-saturate-100 lg:border-b-0 lg:shadow-none ${
           isScrolled ? "lg:pb-3" : "lg:pb-8"
@@ -228,7 +228,7 @@ export default function Header({ variant = "light" }: HeaderProps) {
 
       <nav
         id="mobile-nav-menu"
-        className={`fixed top-20 sm:top-24 left-3 right-3 sm:left-4 sm:right-4 z-50 lg:hidden rounded-2xl bg-white shadow-2xl border border-gray-100 p-3 sm:p-4 transition-all duration-300 origin-top max-h-[calc(100dvh-6rem)] overflow-y-auto ${
+        className={`fixed top-16 sm:top-[4.5rem] left-3 right-3 sm:left-4 sm:right-4 z-50 lg:hidden rounded-2xl bg-white shadow-2xl border border-gray-100 p-3 sm:p-4 transition-all duration-300 origin-top max-h-[calc(100dvh-5rem)] overflow-y-auto ${
           mobileOpen ? "opacity-100 scale-100 pointer-events-auto" : "opacity-0 scale-95 pointer-events-none"
         }`}
         aria-hidden={!mobileOpen}
