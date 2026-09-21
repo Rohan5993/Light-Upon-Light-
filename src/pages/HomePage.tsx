@@ -458,7 +458,7 @@ export default function HomePage() {
         <main className="relative z-10 px-3 sm:px-6 md:px-10 lg:px-16 flex-1 flex flex-col justify-center w-full pt-4 sm:pt-6 pb-10 md:pt-0 md:pb-0">
           <div className="relative w-full max-w-4xl">
             <div className="relative">
-              <h1 className="text-[22px] sm:text-[28px] md:text-[36px] lg:text-[48px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-6 sm:mb-8 md:mb-9 lg:mb-8 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
+              <h1 className="text-[22px] sm:text-[28px] md:text-[32px] lg:text-[36px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-6 sm:mb-8 md:mb-9 lg:mb-8 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
                 <span className="block">Their Light</span>
                 <span className="block">Is Already There.</span>
                 <span className="block">Help Us Make It Shine.</span>
@@ -571,7 +571,10 @@ export default function HomePage() {
             </h2>
 
             <ScrollColorWords
-              text={`Founded by the denial of a simple cup of tea because of a disability, yet it was that small moment started a movement. Light Upon Light (nonprofit organization) grows from lived experience, led by a differently-abled woman who belongs to the very community she is fighting for. Through advocacy, accessibility, education, and equality, she is creating a community where dignity is honored, belonging is expected, and differences are celebrated. Rest assured that at Light Upon Light, every human being is deserving of, and will receive, a cup of tea.`}
+              text={`Founded by the denial of a simple cup of tea because of a disability, yet it was that small moment started a movement. Light Upon Light (nonprofit organization) grows from lived experience, led by a differently-abled woman who belongs to the very community she is fighting for.
+
+Through advocacy, accessibility, education, and equality, she is creating a community where dignity is honored, belonging is expected, and differences are celebrated. Rest assured that at Light Upon Light, every human being is deserving of, and will receive, a cup of tea.`}
+              highlights={["advocacy", "accessibility", "education", "equality"]}
               className="text-[15px] md:text-base font-medium leading-[1.75] tracking-[-0.01em] mb-8 text-slate-900"
             />
 
@@ -625,7 +628,7 @@ export default function HomePage() {
           <p className="text-[10px] md:text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-5">
             Our Work
           </p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-[-0.03em] leading-[1.1] mb-10 md:mb-12 max-w-2xl">
+          <h2 className="text-3xl sm:text-4xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-[1.1] mb-5 md:mb-6 max-w-2xl">
             What We Do?
           </h2>
 
