@@ -458,15 +458,15 @@ export default function HomePage() {
         <main className="relative z-10 px-3 sm:px-6 md:px-10 lg:px-16 flex-1 flex flex-col justify-center w-full pt-4 sm:pt-6 pb-10 md:pt-0 md:pb-0">
           <div className="relative w-full max-w-4xl">
             <div className="relative">
-              <h1 className="text-[22px] sm:text-[28px] md:text-[36px] lg:text-[48px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-5 sm:mb-6 lg:mb-8 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
+              <h1 className="text-[22px] sm:text-[28px] md:text-[36px] lg:text-[48px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-6 sm:mb-8 md:mb-9 lg:mb-8 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
                 <span className="block">Their Light</span>
                 <span className="block">Is Already There.</span>
                 <span className="block">Help Us Make It Shine.</span>
               </h1>
-              <p className="text-[9px] sm:text-[10px] md:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F5E8A8]/90 mb-2 sm:mb-2.5 drop-shadow-[0_1px_4px_rgba(0,0,0,0.25)]">
+              <p className="text-[9px] sm:text-[10px] md:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F5E8A8]/90 mb-2.5 sm:mb-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.25)]">
                 Our Mission
               </p>
-              <p className="text-sm sm:text-[15px] md:text-base lg:text-xl text-white leading-[1.65] sm:leading-[1.75] md:leading-[1.8] mb-7 sm:mb-8 lg:mb-10 max-w-2xl font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
+              <p className="text-sm sm:text-[15px] md:text-base lg:text-xl text-white leading-[1.65] sm:leading-[1.75] md:leading-[1.8] mb-8 sm:mb-10 md:mb-11 lg:mb-10 w-full md:max-w-[60%] lg:max-w-2xl font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
                 We exist to help differently-abled people through advocacy, accessibility, and equality while changing society&apos;s perceptions through education.
               </p>
 
