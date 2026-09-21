@@ -404,7 +404,7 @@ export default function AboutPage() {
               <div className="w-1.5 h-1.5 rounded-full bg-purple-400" />
               About Light Upon Light
             </div>
-            <h1 className="text-[1.875rem] sm:text-[2.5rem] md:text-[3rem] font-bold text-gray-900 tracking-tight leading-tight mb-6">
+            <h1 className="text-[1.875rem] sm:text-[2.5rem] md:text-[36px] font-bold text-gray-900 tracking-tight leading-tight mb-6">
               More Than a Nonprofit. A Movement for Change.
             </h1>
             <p className="text-base sm:text-lg text-gray-500 font-medium leading-relaxed max-w-2xl">
@@ -665,7 +665,7 @@ export default function AboutPage() {
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-4">
                 Leadership
               </p>
-              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-slate-900 tracking-[-0.04em] leading-[1.05]">
+              <h2 className="text-3xl sm:text-4xl md:text-[36px] font-bold text-slate-900 tracking-[-0.04em] leading-[1.05]">
                 Our Board
                 <span className="block text-slate-300">Members</span>
               </h2>

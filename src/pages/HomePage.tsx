@@ -718,7 +718,7 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
               <p className="text-[10px] md:text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-4">
                 Programs
               </p>
-              <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-slate-900 tracking-[-0.03em]">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em]">
                 Our Radiant Programs
               </h2>
               <p className="mt-4 text-slate-500 font-medium leading-relaxed max-w-xl">
@@ -849,7 +849,7 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
                 Impact
               </p>
             </div>
-            <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-slate-900 tracking-[-0.03em] leading-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-tight">
               Your Light in Action
             </h2>
             <p className="mt-4 text-base sm:text-lg text-slate-500 font-medium leading-relaxed">
@@ -1005,7 +1005,7 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
               <p className="text-[10px] md:text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-5">
                 Our Language
               </p>
-              <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-slate-900 tracking-[-0.03em] leading-[1.12]">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-[1.12]">
                 Words Matter.
                 <br />
                 <span className="text-[#7107E7]">Choice Matters More.</span>
