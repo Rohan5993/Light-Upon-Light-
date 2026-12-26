@@ -17,9 +17,14 @@ create table if not exists public.cms_blog_posts (
   image_url text not null default '',
   is_featured boolean not null default false,
   published boolean not null default true,
+  created_by text not null default '',
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
+
+-- Safe for existing projects that already have cms_blog_posts
+alter table public.cms_blog_posts
+  add column if not exists created_by text not null default '';
 
 create index if not exists cms_blog_posts_published_idx on public.cms_blog_posts (published);
 create index if not exists cms_blog_posts_featured_idx on public.cms_blog_posts (is_featured);

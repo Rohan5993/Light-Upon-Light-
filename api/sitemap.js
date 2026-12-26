@@ -3,7 +3,6 @@ const SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>https://thelightuponlight.org/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/about</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/about/ronahi-zebari</loc><lastmod>2026-09-11</lastmod></url>
-  <url><loc>https://thelightuponlight.org/press</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/programs</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/programs/enlighten</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/programs/big-light-little-light</loc><lastmod>2026-09-11</lastmod></url>
@@ -13,6 +12,8 @@ const SITEMAP = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>https://thelightuponlight.org/programs/meet-our-light</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/volunteer</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/donate</loc><lastmod>2026-09-11</lastmod></url>
+  <url><loc>https://thelightuponlight.org/privacy</loc><lastmod>2026-10-17</lastmod></url>
+  <url><loc>https://thelightuponlight.org/terms</loc><lastmod>2026-10-17</lastmod></url>
   <url><loc>https://thelightuponlight.org/contact</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/contact/appointment</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://thelightuponlight.org/blog</loc><lastmod>2026-09-11</lastmod></url>

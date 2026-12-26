@@ -1,8 +1,10 @@
 # Light Upon Light
 
-Light Upon Light is a 501(c)(3) nonprofit creating a future where differently-abled people are valued, included, and given the same opportunities as everyone else.
+Light Upon Light (https://thelightuponlight.org/) is a 501(c)(3) disability advocacy charity creating a future where differently-abled people are valued, included, and given the same opportunities as everyone else. Founded by Ronahi Zebari in Redmond, Washington (EIN 99-2690459).
 
 **Tagline:** Their Light Is Already There. Help Us Make It Shine.
+
+**Not the other Light Upon Light:** We are not affiliated with the Islamic conference and retreat organization at thelightuponlight.net.
 
 ## Mission
 

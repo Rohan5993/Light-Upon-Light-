@@ -11,20 +11,20 @@ const ROUTES = [
   {
     path: "/",
     file: "index.html",
-    title: "Light Upon Light | Official Website — Disability Advocacy Nonprofit",
+    title: "Light Upon Light | Official Website, Disability Advocacy Charity",
     description:
-      "Light Upon Light is a 501(c)(3) nonprofit in Redmond, Washington, led by Ronahi Zebari. We advance advocacy, accessibility, education, and equality for differently-abled people. EIN 99-2690459.",
+      "Official website of Light Upon Light (thelightuponlight.org)—a disability advocacy charity and 501(c)(3) nonprofit in Redmond, Washington, founded by Ronahi Zebari (EIN 99-2690459). Not the Islamic conference brand at thelightuponlight.net.",
     h1: "Their Light Is Already There. Help Us Make It Shine.",
-    body: "We exist to help differently-abled people through advocacy, accessibility, and equality while changing society's perceptions through education.",
+    body: "Light Upon Light (thelightuponlight.org) helps differently-abled people through advocacy, accessibility, and equality while changing society's perceptions through education. We are not the Islamic conference organization at thelightuponlight.net.",
   },
   {
     path: "/about",
     file: "about/index.html",
     title: "About Light Upon Light | Our Mission, Founder & Board",
     description:
-      "Learn about Light Upon Light (EIN 99-2690459), a Washington 501(c)(3) nonprofit founded by Ronahi Zebari for advocacy, accessibility, education, and equality for differently-abled people.",
+      "About Light Upon Light (thelightuponlight.org), EIN 99-2690459—a Washington 501(c)(3) disability advocacy nonprofit founded by Ronahi Zebari. Not affiliated with thelightuponlight.net conference events.",
     h1: "About Light Upon Light",
-    body: "Light Upon Light (EIN 99-2690459) is a Washington State 501(c)(3) nonprofit founded by Ronahi Zebari. We are a disability advocacy and accessibility organization based in Redmond and Everett, Washington. We are not affiliated with similarly named conference, religious, or international event brands that also use the phrase Light Upon Light.",
+    body: "Light Upon Light (EIN 99-2690459) is a Washington State 501(c)(3) disability advocacy nonprofit founded by Ronahi Zebari, based in Redmond and Everett, Washington. Official site: https://thelightuponlight.org/. We are not affiliated with the Islamic conference brand at thelightuponlight.net.",
   },
   {
     path: "/about/ronahi-zebari",
@@ -34,15 +34,6 @@ const ROUTES = [
       "Ronahi Zebari is the Founder & CEO of Light Upon Light, a Redmond, Washington 501(c)(3) nonprofit advancing dignity and inclusion for differently-abled people.",
     h1: "Ronahi Zebari, Founder & CEO of Light Upon Light",
     body: "Ronahi Zebari is the Founder and CEO of Light Upon Light, a 501(c)(3) nonprofit based in Redmond, Washington. After being denied a cup of tea because of her disability, she built Light Upon Light to advance advocacy, accessibility, education, and equality for differently-abled people.",
-  },
-  {
-    path: "/press",
-    file: "press/index.html",
-    title: "Press & Media Kit | Light Upon Light",
-    description:
-      "Official boilerplate, facts, and media contacts for Light Upon Light, a 501(c)(3) disability advocacy nonprofit in Redmond, Washington.",
-    h1: "Press & Media Kit",
-    body: "Light Upon Light is a 501(c)(3) nonprofit (EIN 99-2690459) based in Redmond, Washington. Website: https://thelightuponlight.org/. Media contact: Info@thelightuponlight.org. Phone: 206-766-0884.",
   },
   {
     path: "/programs",
@@ -116,6 +107,24 @@ const ROUTES = [
     description: "Support Light Upon Light, a tax-deductible 501(c)(3) nonprofit (EIN 99-2690459).",
     h1: "Donate to Light Upon Light",
     body: "Donate to Light Upon Light, a 501(c)(3) nonprofit (EIN 99-2690459) based in Redmond, Washington. Donations support advocacy, accessibility, education, and equality for differently-abled people.",
+  },
+  {
+    path: "/privacy",
+    file: "privacy/index.html",
+    title: "Privacy Policy | Light Upon Light",
+    description:
+      "How Light Upon Light collects, uses, and protects personal information on thelightuponlight.org, including donations, contact forms, and volunteering.",
+    h1: "Privacy Policy",
+    body: "Light Upon Light’s Privacy Policy explains how we collect, use, and share information when you visit our website, contact us, volunteer, book an appointment, or make a donation.",
+  },
+  {
+    path: "/terms",
+    file: "terms/index.html",
+    title: "Terms & Conditions | Light Upon Light",
+    description:
+      "Terms governing use of the Light Upon Light website, donations, volunteering, and related online services.",
+    h1: "Terms & Conditions",
+    body: "These Terms & Conditions govern your use of thelightuponlight.org and related online services operated by Light Upon Light, a 501(c)(3) nonprofit in Redmond, Washington.",
   },
   {
     path: "/contact",

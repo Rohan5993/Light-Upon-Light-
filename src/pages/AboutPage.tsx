@@ -148,7 +148,12 @@ const FAQ_ITEMS = [
   {
     question: "What is Light Upon Light?",
     answer:
-      "Light Upon Light is a 501(c)(3) organization founded through lived experience, dedicated to building a future where differently-abled people are valued for who they are and given the same opportunities as everyone else.",
+      "Light Upon Light (thelightuponlight.org) is a 501(c)(3) disability advocacy charity founded through lived experience by Ronahi Zebari in Redmond, Washington (EIN 99-2690459). We are dedicated to building a future where differently-abled people are valued for who they are and given the same opportunities as everyone else.",
+  },
+  {
+    question: "Are you the Light Upon Light Islamic conference organization?",
+    answer:
+      "No. We are not affiliated with the Islamic conferences, seminars, or retreats organization that also uses the name “Light Upon Light” (including thelightuponlight.net). Our charity focuses on disability advocacy, accessibility, education, and equality for differently-abled people in Washington.",
   },
   {
     question: "Who does Light Upon Light serve?",
@@ -405,7 +410,8 @@ export default function AboutPage() {
               About Light Upon Light
             </div>
             <h1 className="text-[1.875rem] sm:text-[2.5rem] md:text-[36px] font-bold text-gray-900 tracking-tight leading-tight mb-6">
-              More Than a Nonprofit. A Movement for Change.
+              <span className="block">More Than a Nonprofit.</span>
+              <span className="block text-sky-500">A Movement for Change.</span>
             </h1>
             <p className="text-base sm:text-lg text-gray-500 font-medium leading-relaxed max-w-2xl">
               What began with one moment of exclusion has grown into a movement dedicated to creating a world where differently-abled people are treated with dignity and respect, valued for who they are, and given the same opportunities as everyone else.
@@ -414,7 +420,7 @@ export default function AboutPage() {
           <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-xl border border-white">
             <img
               src={siteImages.aboutHero}
-              alt="Young girl smiling in a wheelchair in a classroom"
+              alt="Light Upon Light group smiling together outside"
               className="w-full h-full object-cover object-top"
             />
           </div>
@@ -441,7 +447,7 @@ export default function AboutPage() {
                   Our Founder &amp; CEO was denied something that simple because of her disability. That one unfair moment revealed how often differently-abled people are overlooked and denied basic dignity.
                 </p>
                 <p>
-                  What began as personal pain became a movement—fighting for advocacy, accessibility, education, and equality so differently-abled individuals finally get the rights and respect they deserve.
+                  What began as personal pain became a movement, fighting for advocacy, accessibility, education, and equality so differently-abled individuals finally get the rights and respect they deserve.
                 </p>
               </div>
 
@@ -504,7 +510,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-10 max-w-2xl">
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-violet-500 mb-3">Who We Serve</p>
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-tight">
               We Stand & Elevate Our Chair With the People We Serve.
             </h2>
             <p className="text-slate-500 font-medium leading-relaxed mt-3">
@@ -549,7 +555,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-10 md:mb-12 max-w-2xl">
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-violet-500 mb-3">History</p>
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight mb-3">
+            <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-tight mb-3">
               Key moments that shaped our mission.
             </h2>
             <p className="text-slate-500 font-medium leading-relaxed">
@@ -607,7 +613,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl mb-10">
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-violet-500 mb-3">How We Create Change</p>
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-tight">
               Creating Lasting Change Takes
               <br />
               <span className="text-sky-500">All of Us.</span>
@@ -665,7 +671,7 @@ export default function AboutPage() {
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-4">
                 Leadership
               </p>
-              <h2 className="text-3xl sm:text-4xl md:text-[36px] font-bold text-slate-900 tracking-[-0.04em] leading-[1.05]">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.04em] leading-[1.05]">
                 Our Board
                 <span className="block text-slate-300">Members</span>
               </h2>
@@ -774,7 +780,7 @@ export default function AboutPage() {
                   <CircleHelp size={12} />
                   FAQ
                 </div>
-                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight mb-4">
+                <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-gray-900 tracking-tight mb-4">
                   Frequently Asked Questions
                 </h2>
                 <p className="text-gray-500 font-medium leading-relaxed mb-6">
@@ -869,7 +875,7 @@ export default function AboutPage() {
                 <HeartHandshake size={12} />
                 Get Involved
               </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-gray-900 tracking-tight">
                 Join the Movement
               </h2>
               <p className="text-gray-500 font-medium max-w-xl mt-3">

@@ -153,12 +153,41 @@ export type BlogPostInput = {
   published: boolean;
 };
 
+function creatorDisplayName(user: {
+  email?: string | null;
+  user_metadata?: Record<string, unknown> | null;
+} | null): string {
+  if (!user) return "";
+  const meta = user.user_metadata ?? {};
+  const fromMeta = [meta.full_name, meta.name, meta.given_name]
+    .map((v) => (typeof v === "string" ? v.trim() : ""))
+    .find(Boolean);
+  if (fromMeta) return fromMeta;
+  return user.email?.trim() ?? "";
+}
+
 export async function createBlogPost(input: BlogPostInput): Promise<BlogPostRow> {
-  const { data, error } = await getSupabase()
+  const supabase = getSupabase();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+  const created_by = creatorDisplayName(user);
+
+  const withCreator = { ...input, created_by };
+  let { data, error } = await supabase
     .from("cms_blog_posts")
-    .insert(input)
+    .insert(withCreator)
     .select("*")
     .single();
+
+  // Column may not exist until migration is applied — fall back once.
+  if (error && /created_by/i.test(error.message)) {
+    ({ data, error } = await supabase
+      .from("cms_blog_posts")
+      .insert(input)
+      .select("*")
+      .single());
+  }
 
   if (error) throw error;
   return data as BlogPostRow;

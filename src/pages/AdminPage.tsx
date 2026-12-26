@@ -200,6 +200,7 @@ function PostList({
                 {post.date_label || "No date"} ·{" "}
                 {post.published ? "Published" : "Draft"}
                 {post.is_featured ? " · Featured" : ""}
+                {post.created_by ? ` · Created by ${post.created_by}` : ""}
               </p>
             </div>
             <div className="flex shrink-0 gap-2">
@@ -253,6 +254,7 @@ function PostEditor({ isEditor }: { isEditor: boolean }) {
   const isNew = !id || id === "new";
   const navigate = useNavigate();
   const [form, setForm] = useState<BlogPostInput>(emptyForm());
+  const [createdBy, setCreatedBy] = useState("");
   const [loading, setLoading] = useState(!isNew);
   const [saving, setSaving] = useState(false);
   const [uploading, setUploading] = useState(false);
@@ -281,6 +283,7 @@ function PostEditor({ isEditor }: { isEditor: boolean }) {
           is_featured: row.is_featured,
           published: row.published,
         });
+        setCreatedBy(row.created_by || "");
         setSlugTouched(true);
       } catch (err) {
         if (mounted) {
@@ -355,6 +358,12 @@ function PostEditor({ isEditor }: { isEditor: boolean }) {
           Back to list
         </Link>
       </div>
+
+      {!isNew && createdBy ? (
+        <p className="text-sm text-gray-600">
+          Created by <span className="font-medium text-gray-900">{createdBy}</span>
+        </p>
+      ) : null}
 
       {error ? (
         <p className="rounded-md bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>

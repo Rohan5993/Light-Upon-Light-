@@ -1,6 +1,8 @@
 # About Light Upon Light
 
-Light Upon Light is more than a nonprofit — it is a movement for change for differently-abled people through advocacy, accessibility, education, and equality.
+Light Upon Light (https://thelightuponlight.org/) is more than a nonprofit — it is a disability advocacy charity and movement for change for differently-abled people through advocacy, accessibility, education, and equality. EIN 99-2690459.
+
+**Not the other Light Upon Light:** We are not affiliated with the Islamic conference and retreat organization at thelightuponlight.net.
 
 ## Story
 

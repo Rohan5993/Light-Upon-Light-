@@ -79,14 +79,9 @@ export default function Header({ variant = "light" }: HeaderProps) {
 
   return (
     <>
-      <div
-        className={
-          !isDark
-            ? "h-16 sm:h-[4.5rem] lg:h-[160px]"
-            : "h-16 sm:h-[4.5rem] lg:h-[128px]"
-        }
-        aria-hidden="true"
-      />
+      {isDark ? (
+        <div className="h-16 sm:h-[4.5rem] lg:h-[128px]" aria-hidden="true" />
+      ) : null}
       <header
         className={`fixed top-0 left-0 w-full z-50 pointer-events-none h-16 sm:h-[4.5rem] lg:h-auto px-3 sm:px-6 md:px-10 lg:px-16 lg:py-0 lg:pt-[16px] flex items-center ${
           useLightChrome ? mobileHeaderGlass : "bg-transparent border-b-0 shadow-none"

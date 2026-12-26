@@ -66,7 +66,7 @@ export default function BlogPage() {
             <div className="w-1.5 h-1.5 rounded-full bg-purple-600" />
             Blog
           </div>
-          <h1 className="text-[1.75rem] sm:text-[2rem] md:text-[2.5rem] font-bold text-gray-900 tracking-tight leading-tight mb-4">
+          <h1 className="text-[1.75rem] sm:text-[2rem] md:text-[36px] font-bold text-gray-900 tracking-tight leading-tight mb-4">
             Stories that Inspire Action
           </h1>
           <p className="text-base sm:text-xl text-gray-500 font-medium max-w-3xl leading-snug">

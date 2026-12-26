@@ -38,7 +38,9 @@ No Render / Strapi / Decap required for the public site or blog editing.
 
 | Variable | Purpose |
 | --- | --- |
-| `VITE_PAYPAL_CLIENT_ID` | Donate buttons |
+| `STRIPE_SECRET_KEY` | Stripe Checkout (server / Vercel only) |
+| `STRIPE_WEBHOOK_SECRET` | Stripe webhook signature verify |
+| `VITE_STRIPE_PUBLISHABLE_KEY` | Optional; Checkout redirect does not require it yet |
 | `VITE_EMAILJS_*` | Donation thank-you emails |
 
 Editors are allowlisted in Supabase table `cms_blog_editors`. Schema: `supabase/schema.sql`.

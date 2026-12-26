@@ -78,17 +78,23 @@ export default function DonationThankYouModal({
             means the world. You are helping differently-abled people access dignity, opportunity,
             and belonging.
           </p>
+          {frequency === "monthly" && (
+            <p className="text-sm text-slate-500 font-medium leading-relaxed">
+              This gift renews automatically each month. You can cancel anytime from the receipt
+              email Stripe sends you.
+            </p>
+          )}
           <div className="rounded-2xl bg-[#F7FBFF] border border-sky-100 px-4 py-3 flex items-start gap-3">
             <HeartHandshake size={18} className="text-[#7107E7] shrink-0 mt-0.5" />
             <p className="text-sm text-slate-600 font-medium leading-relaxed">
               {emailStatus === "sending" &&
-                "Sending your thank-you email now. PayPal will also send a payment receipt."}
+                "Sending your thank-you email now. Stripe will also send a payment receipt."}
               {emailStatus === "sent" &&
-                "A thank-you email is on its way to you. PayPal will also send a payment receipt for your records."}
+                "A thank-you email is on its way to you. Stripe will also send a payment receipt for your records."}
               {emailStatus === "failed" &&
-                "Your payment succeeded. PayPal will send a payment receipt. If a custom thank-you email does not arrive, our email service still needs to be connected."}
+                "Your payment succeeded. Stripe will send a payment receipt. If a custom thank-you email does not arrive, our email service still needs to be connected."}
               {emailStatus === "idle" &&
-                "A thank-you email is on its way to you. PayPal will also send a payment receipt for your records."}
+                "A thank-you email is on its way to you. Stripe will also send a payment receipt for your records."}
             </p>
           </div>
           <button

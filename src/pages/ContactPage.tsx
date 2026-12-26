@@ -13,6 +13,7 @@ import {
   Linkedin,
   Youtube,
   Music2,
+  X,
 } from "lucide-react";
 import Header from "../components/Header";
 import Seo from "../components/Seo";
@@ -28,6 +29,7 @@ const SOCIAL_ICONS = {
   LinkedIn: Linkedin,
   YouTube: Youtube,
   TikTok: Music2,
+  X,
 } as const;
 
 const ADDRESS = "16305 NE 87th St, Redmond, WA 98052";

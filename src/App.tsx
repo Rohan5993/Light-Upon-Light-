@@ -9,10 +9,11 @@ const BlogDetailPage = lazy(() => import("./pages/BlogDetailPage"));
 const DonatePage = lazy(() => import("./pages/DonatePage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const FounderPage = lazy(() => import("./pages/FounderPage"));
-const PressPage = lazy(() => import("./pages/PressPage"));
 const VolunteerPage = lazy(() => import("./pages/VolunteerPage"));
 const ContactPage = lazy(() => import("./pages/ContactPage"));
 const AppointmentPage = lazy(() => import("./pages/AppointmentPage"));
+const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicyPage"));
+const TermsPage = lazy(() => import("./pages/TermsPage"));
 const AdminPage = lazy(() => import("./pages/AdminPage"));
 
 const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -23,6 +24,34 @@ function RouteFallback() {
       Loading…
     </div>
   );
+}
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+  }, []);
+
+  useEffect(() => {
+    const toTop = () => {
+      window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+    };
+    toTop();
+    // Lazy routes paint after this effect; scroll again once layout is ready.
+    const frame = window.requestAnimationFrame(toTop);
+    const timer = window.setTimeout(toTop, 0);
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.clearTimeout(timer);
+    };
+  }, [pathname]);
+
+  return null;
 }
 
 function BootHeroCleanup() {
@@ -46,6 +75,7 @@ function BootHeroCleanup() {
 export default function App() {
   return (
     <Router basename={routerBasename || undefined}>
+      <ScrollToTop />
       <BootHeroCleanup />
       <Suspense fallback={<RouteFallback />}>
         <Routes>
@@ -56,11 +86,12 @@ export default function App() {
           <Route path="/blog/:id" element={<BlogDetailPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/about/ronahi-zebari" element={<FounderPage />} />
-          <Route path="/press" element={<PressPage />} />
           <Route path="/volunteer" element={<VolunteerPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/contact/appointment" element={<AppointmentPage />} />
           <Route path="/donate" element={<DonatePage />} />
+          <Route path="/privacy" element={<PrivacyPolicyPage />} />
+          <Route path="/terms" element={<TermsPage />} />
           <Route path="/admin/*" element={<AdminPage />} />
         </Routes>
       </Suspense>

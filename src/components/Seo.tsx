@@ -3,7 +3,7 @@ import { absoluteUrl, organizationJsonLd, SITE_ORIGIN, type PageSeo } from "../d
 
 const ORG_SCRIPT_ID = "lul-organization-jsonld";
 const PAGE_SCRIPT_ID = "lul-page-jsonld";
-const DEFAULT_IMAGE = `${SITE_ORIGIN}/icon-512.png`;
+const DEFAULT_IMAGE = `${SITE_ORIGIN}/icon-512.png?v=29`;
 
 function upsertMeta(attr: "name" | "property", key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);

@@ -16,9 +16,7 @@ import HoverFillLink from "../components/HoverFillLink";
 import AnimatedText, { FadeIn } from "../components/motion/AnimatedText";
 import ScrollColorWords from "../components/motion/ScrollColorWords";
 import { TestimonialCard } from "../components/TestimonialCard";
-
-const HERO_MOBILE = "/hero-mobile.webp?v=2";
-const HERO_DESKTOP = "/hero-desktop.webp?v=2";
+import heroSectionImg from "../assets/images/herosectionImgv8.jpeg";
 
 function avatarDataUri(initials: string, color: string) {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><rect width="128" height="128" fill="${color}"/><text x="64" y="72" text-anchor="middle" font-family="system-ui,sans-serif" font-size="44" font-weight="700" fill="#fff">${initials}</text></svg>`;
@@ -398,75 +396,47 @@ export default function HomePage() {
   return (
     <>
       <Seo {...PAGE_SEO.home} includeOrganizationSchema />
-      <div className="relative min-h-screen min-h-[100dvh] overflow-hidden selection:bg-purple-100 font-sans flex flex-col">
+      <div className="relative overflow-hidden selection:bg-purple-100 font-sans flex flex-col">
         <Header variant="light" />
-        {/* Background Hero Image — left blur + black wash; stops before the girl */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
-          <picture>
-            <source media="(min-width: 768px)" srcSet={HERO_DESKTOP} type="image/webp" />
-            <img
-              src={HERO_MOBILE}
-              alt="Young girl smiling in a wheelchair by a fountain"
-              width={1080}
-              height={680}
-              decoding="async"
-              fetchPriority="high"
-              className="w-full h-full object-cover object-[center_40%] [image-rendering:auto]"
-            />
-          </picture>
-          {/* Mobile / tablet: full black wash for readable copy */}
-          <div
-            aria-hidden
-            className="absolute inset-0 pointer-events-none bg-black/55 lg:hidden"
+        <div className="relative min-h-dvh">
+          <img
+            src={heroSectionImg}
+            alt="Young girl smiling in a wheelchair by a fountain"
+            width={1600}
+            height={701}
+            decoding="async"
+            fetchPriority="high"
+            className="absolute inset-0 w-full h-full object-cover object-[76%_center] sm:object-[70%_center] lg:object-[62%_center]"
           />
-          {/* Desktop: left-side blur + black wash */}
           <div
-            aria-hidden
-            className="absolute inset-0 pointer-events-none hidden lg:block"
+            className="absolute inset-y-0 left-0 z-[1] w-full pointer-events-none lg:hidden"
             style={{
-              WebkitMaskImage:
-                "linear-gradient(to right, #000 0%, #000 35%, rgba(0,0,0,0.55) 48%, transparent 60%)",
-              maskImage:
-                "linear-gradient(to right, #000 0%, #000 35%, rgba(0,0,0,0.55) 48%, transparent 60%)",
+              background:
+                "linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.62) 36%, rgba(0,0,0,0.22) 62%, rgba(0,0,0,0) 80%)",
             }}
-          >
-            <picture>
-              <source media="(min-width: 768px)" srcSet={HERO_DESKTOP} type="image/webp" />
-              <img
-                src={HERO_MOBILE}
-                alt=""
-                width={1080}
-                height={680}
-                decoding="async"
-                className="h-full w-full object-cover object-[center_40%] blur-[6px] scale-105 opacity-70"
-              />
-            </picture>
-          </div>
-          <div
-            aria-hidden
-            className="absolute inset-0 pointer-events-none bg-black/65 hidden lg:block"
-            style={{
-              WebkitMaskImage:
-                "linear-gradient(to right, #000 0%, #000 32%, rgba(0,0,0,0.55) 45%, transparent 55%)",
-              maskImage:
-                "linear-gradient(to right, #000 0%, #000 32%, rgba(0,0,0,0.55) 45%, transparent 55%)",
-            }}
+            aria-hidden="true"
           />
-        </div>
+          <div
+            className="absolute inset-y-0 left-0 z-[1] hidden lg:block pointer-events-none w-[min(84%,52rem)]"
+            style={{
+              background:
+                "linear-gradient(90deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.7) 62%, rgba(0,0,0,0.32) 80%, rgba(0,0,0,0) 100%)",
+            }}
+            aria-hidden="true"
+          />
 
         {/* Hero Content — same horizontal inset as header logo */}
-        <main className="relative z-10 px-3 sm:px-6 md:px-10 lg:px-16 flex-1 flex flex-col justify-center w-full pt-4 sm:pt-6 pb-10 md:pt-0 md:pb-0">
+        <main className="relative z-10 px-3 sm:px-6 md:px-10 lg:px-16 py-24 sm:py-28 lg:py-32 flex flex-col justify-center w-full min-h-dvh translate-y-6 sm:translate-y-8 lg:translate-y-10">
           <div className="relative w-full max-w-4xl">
-            <div className="relative">
-              <h1 className="text-[22px] sm:text-[28px] md:text-[32px] lg:text-[36px] font-bold text-white leading-[1.2] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-6 sm:mb-8 md:mb-9 lg:mb-8 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
-                <span className="block">Their Light</span>
-                <span className="block">Is Already There.</span>
+            <div className="relative max-w-xl lg:max-w-2xl">
+              <h1 className="text-[1.2rem] sm:text-[1.75rem] md:text-[1.9rem] lg:text-[2.8rem] font-bold text-white leading-[1.15] tracking-[-0.02em] space-y-0.5 sm:space-y-1 mb-4 sm:mb-5 md:mb-6 lg:mb-8 drop-shadow-[0_2px_12px_rgba(0,0,0,0.35)]">
+                <span className="block">Their Light Is Already There.</span>
                 <span className="block">Help Us Make It Shine.</span>
               </h1>
-              <p className="text-[9px] sm:text-[10px] md:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F5E8A8]/90 mb-2.5 sm:mb-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.25)]">
+              <p className="text-[8px] sm:text-[9px] md:text-[10px] lg:text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F5E8A8]/90 mb-2 sm:mb-2.5 md:mb-3 drop-shadow-[0_1px_4px_rgba(0,0,0,0.25)]">
                 Our Mission
               </p>
-              <p className="text-sm sm:text-[15px] md:text-base lg:text-xl text-white leading-[1.65] sm:leading-[1.75] md:leading-[1.8] mb-8 sm:mb-10 md:mb-11 lg:mb-10 w-full md:max-w-[60%] lg:max-w-2xl font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
+              <p className="text-[13px] sm:text-sm md:text-[1rem] lg:text-xl text-white leading-[1.65] sm:leading-[1.7] md:leading-[1.7] lg:leading-[1.8] mb-6 sm:mb-7 md:mb-8 lg:mb-10 w-full md:max-w-[55%] lg:max-w-none font-medium drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)]">
                 We exist to help differently-abled people through advocacy, accessibility, and equality while changing society&apos;s perceptions through education.
               </p>
 
@@ -482,12 +452,13 @@ export default function HomePage() {
                   </div>
                 </Link>
               </div>
-              <p className="mt-5 sm:mt-6 text-xs sm:text-sm md:text-base text-white/95 font-medium max-w-2xl drop-shadow-[0_1px_6px_rgba(0,0,0,0.28)]">
+              <p className="mt-5 sm:mt-6 text-xs sm:text-sm md:text-[1rem] lg:text-base text-white/95 font-medium max-w-2xl sm:max-w-[45vw] lg:max-w-2xl drop-shadow-[0_1px_6px_rgba(0,0,0,0.28)]">
                 Your generosity creates real access, greater opportunity, and lasting change.
               </p>
             </div>
           </div>
         </main>
+        </div>
       </div>
 
       {/* Our Pillars */}
@@ -498,7 +469,7 @@ export default function HomePage() {
               Our Pillars
             </p>
             <h2 className="text-xl sm:text-[2rem] font-bold text-slate-900 tracking-[-0.03em] mb-12 md:mb-16">
-              How we let their light shine.
+              How we make their light shine.
             </h2>
           </FadeIn>
 
@@ -567,7 +538,7 @@ export default function HomePage() {
             </p>
 
             <h2 className="text-xl md:text-[1.5rem] font-bold text-slate-900 tracking-[-0.03em] leading-[1.3] mb-10">
-              Hear the story behind the movement in her own words.
+              Here is the story behind the movement
             </h2>
 
             <ScrollColorWords
@@ -638,6 +609,7 @@ Through advocacy, accessibility, education, and equality, she is creating a comm
                 text={`At Light Upon Light, we create opportunities for differently-abled people while helping build a more accessible and understanding society. Our work includes inclusive education, mentorship, accessible baking and workforce development, accessibility evaluations, mobility aid distribution, and an at-your-door donation service that makes giving easier and more accessible.
 
 Through each of these efforts, we work to remove barriers, create meaningful opportunities, and strengthen connection within our communities. We bring differently-abled and able-bodied people together through education and shared experiences. Every program reflects our commitment to advocacy, accessibility, education, and equality.`}
+                scrollReveal
                 className="text-base md:text-lg font-medium leading-[1.85] tracking-[-0.01em]"
               />
             </div>
@@ -647,8 +619,8 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
                 <img
                   src={programMeetOurLight}
                   alt="Light Upon Light team visiting a community member at their door"
-                  width={960}
-                  height={600}
+                  width={2048}
+                  height={1536}
                   decoding="async"
                   loading="lazy"
                   className="w-full h-full object-cover"
@@ -843,12 +815,9 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
             transition={{ duration: 0.6 }}
             className="max-w-2xl mb-12"
           >
-            <div className="flex items-center gap-3 mb-4">
-              <span className="w-8 h-px bg-[#7107E7]" />
-              <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7107E7]">
-                Impact
-              </p>
-            </div>
+            <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#7107E7] mb-4">
+              Impact
+            </p>
             <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-tight">
               Your Light in Action
             </h2>
@@ -1078,11 +1047,13 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
               </h2>
               <ScrollColorWords
                 text="A future where differently-abled people are seen, heard, and supported; with accessible and welcoming communities and public spaces; the same opportunities to contribute, thrive, and belong as everyone else; and a society that sees them for who they are, not just their disability or diagnosis."
+                scrollReveal
                 className="text-sm md:text-base font-medium leading-relaxed mb-6"
               />
               <ScrollColorWords
                 text="Because every life deserves dignity, opportunity, and belonging."
-                color="#7107E7"
+                scrollReveal
+                blackColor="#7107E7"
                 className="text-sm md:text-base font-semibold leading-snug pl-4 border-l-2 border-[#7107E7]"
               />
             </div>
@@ -1100,7 +1071,7 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
                 <div className="w-1 h-1 rounded-full bg-gray-300" />
                 Blog
               </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900 tracking-tight leading-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-tight leading-tight">
                 Stories that Inspires Action
               </h2>
             </div>
@@ -1152,7 +1123,7 @@ Through each of these efforts, we work to remove barriers, create meaningful opp
                   </p>
                 </div>
 
-                <h2 className="text-3xl md:text-4xl lg:text-[2.75rem] font-bold text-slate-900 tracking-[-0.03em] leading-[1.2]">
+                <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-[1.2]">
                   Together, we can build a future where every person has the chance to shine.
                 </h2>
 

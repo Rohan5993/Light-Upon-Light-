@@ -18,6 +18,7 @@ export type BlogPostRow = {
   image_url: string;
   is_featured: boolean;
   published: boolean;
+  created_by?: string | null;
   created_at: string;
   updated_at: string;
 };

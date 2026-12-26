@@ -81,7 +81,6 @@ export default function Footer({ className = "", topPaddingClass = "pt-[42px] md
                   { label: "Volunteer", path: "/volunteer" },
                   { label: "Contact Us", path: "/contact" },
                   { label: "Donate", path: "/donate" },
-                  { label: "Press", path: "/press" },
                 ].map((link) => (
                   <li key={link.label}>
                     <Link to={link.path} className="text-gray-300 hover:text-white transition-colors text-sm font-medium">
@@ -124,6 +123,17 @@ export default function Footer({ className = "", topPaddingClass = "pt-[42px] md
 
         <div className="pt-3 border-t border-white/10 text-center text-xs text-gray-400 font-medium space-y-1.5">
           <p>© 2026 Light Upon Light. All rights reserved.</p>
+          <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[11px]">
+            <Link to="/privacy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <span className="text-white/20" aria-hidden="true">
+              ·
+            </span>
+            <Link to="/terms" className="hover:text-white transition-colors">
+              Terms &amp; Conditions
+            </Link>
+          </p>
           <p className="text-[11px] text-gray-400 max-w-3xl mx-auto leading-snug">
             A 501(c)(3) nonprofit organization (EIN 99-2690459). Donations are tax-deductible as allowed by law. Verify our status on the IRS website.
           </p>

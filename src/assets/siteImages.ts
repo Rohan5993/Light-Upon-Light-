@@ -17,7 +17,7 @@ import getInvolvedReadOurStories from "./images/read-our -story.webp";
 import education from "./images/education.jpeg";
 import workforce from "./images/workforce.webp";
 import mobility from "./images/mobility.jpeg";
-import aboutHero from "./images/about-hs.webp";
+import aboutHero from "./images/abouths.jpeg";
 import contactHero from "./images/contact-hs.webp";
 import volunteerHero from "./images/volunteer-hero.webp";
 import ourStory from "./images/our-story.webp";

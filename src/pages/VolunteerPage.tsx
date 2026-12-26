@@ -192,7 +192,7 @@ export default function VolunteerPage() {
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-4">
                 Ways to Help
               </p>
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-[-0.03em] leading-tight mb-4">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-tight mb-4">
                 Find a Role That Fits Your Gifts.
               </h2>
               <p className="text-slate-500 font-medium leading-relaxed">
@@ -236,7 +236,7 @@ export default function VolunteerPage() {
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#38BDF8] mb-4">
                 Get started
               </p>
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-[-0.03em] leading-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] leading-tight">
                 Three Simple Steps to Join the Movement
               </h2>
             </div>
@@ -268,7 +268,7 @@ export default function VolunteerPage() {
               <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-[#7107E7] mb-4">
                 Volunteer Form
               </p>
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 tracking-[-0.03em] mb-3">
+              <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] mb-3">
                 Complete the Volunteer Form
               </h2>
               <p className="text-slate-500 font-medium leading-relaxed">
@@ -409,7 +409,7 @@ export default function VolunteerPage() {
           <div className="max-w-7xl mx-auto">
             <div className="rounded-2xl sm:rounded-[1.75rem] overflow-hidden bg-gradient-to-br from-[#F3E8FF] to-[#E0F2FE] border border-violet-100 px-6 py-8 sm:px-10 sm:py-10 md:px-12 md:py-12 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
               <div className="max-w-2xl">
-                <h2 className="text-2xl md:text-3xl font-bold text-slate-900 tracking-[-0.03em] mb-3">
+                <h2 className="text-2xl sm:text-3xl md:text-[36px] font-bold text-slate-900 tracking-[-0.03em] mb-3">
                   Explore Our Programs
                 </h2>
                 <p className="text-slate-600 font-medium leading-relaxed">

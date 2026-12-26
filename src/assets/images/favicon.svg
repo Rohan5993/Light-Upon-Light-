@@ -1,33 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Light Upon Light">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
-    <linearGradient id="tile" x1="6" y1="2" x2="58" y2="62" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C392FF"/>
-      <stop offset="40%" stop-color="#8B3DFF"/>
-      <stop offset="100%" stop-color="#6109D4"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#60A5FA"/>
     </linearGradient>
-    <linearGradient id="mark" x1="18" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF6D0"/>
-      <stop offset="45%" stop-color="#F6CB4A"/>
-      <stop offset="100%" stop-color="#E59A12"/>
-    </linearGradient>
+    <radialGradient id="shine" cx="32%" cy="28%" r="65%">
+      <stop stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-
-  <!-- Violet tile — never black -->
-  <rect width="64" height="64" rx="14" ry="14" fill="url(#tile)"/>
-  <rect x="1.25" y="1.25" width="61.5" height="61.5" rx="12.75" ry="12.75" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.25"/>
-
-  <!-- Same as the Upon "O": open ring + 4 diagonal lines (one shorter) -->
-  <g fill="none" stroke="url(#mark)" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="32" cy="32" r="10"/>
-    <!-- Top-left -->
-    <path d="M24.2 24.2 L15.4 15.4"/>
-    <!-- Top-right -->
-    <path d="M39.8 24.2 L48.6 15.4"/>
-    <!-- Bottom-right -->
-    <path d="M39.8 39.8 L48.6 48.6"/>
-    <!-- Bottom-left — shorter, matching the logo -->
-    <path d="M24.2 39.8 L19.2 44.8"/>
+  <circle cx="32" cy="32" r="30" fill="url(#bg)"/>
+  <circle cx="32" cy="32" r="30" fill="url(#shine)"/>
+  <circle cx="32" cy="32" r="29.2" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.6"/>
+  <g transform="translate(32 32)" stroke="#FFD63C" stroke-width="3.2" stroke-linecap="round">
+    <circle r="9" fill="none"/>
+    <line x1="-9.2" y1="-9.2" x2="-16.5" y2="-16.5"/>
+    <line x1="9.2" y1="-9.2" x2="16.5" y2="-16.5"/>
+    <line x1="9.2" y1="9.2" x2="16.5" y2="16.5"/>
+    <line x1="-9.2" y1="9.2" x2="-16.5" y2="16.5"/>
+    <line x1="0" y1="-10.5" x2="0" y2="-15.2" stroke-width="2.6"/>
+    <line x1="0" y1="10.5" x2="0" y2="15.2" stroke-width="2.6"/>
   </g>
-
-  <circle cx="23" cy="20.5" r="7.5" fill="#FFFFFF" fill-opacity="0.12"/>
 </svg>

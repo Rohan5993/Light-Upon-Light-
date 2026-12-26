@@ -1,7 +1,6 @@
 https://thelightuponlight.org/
 https://thelightuponlight.org/about
 https://thelightuponlight.org/about/ronahi-zebari
-https://thelightuponlight.org/press
 https://thelightuponlight.org/programs
 https://thelightuponlight.org/programs/enlighten
 https://thelightuponlight.org/programs/big-light-little-light
@@ -11,6 +10,8 @@ https://thelightuponlight.org/programs/sending-light-abroad
 https://thelightuponlight.org/programs/meet-our-light
 https://thelightuponlight.org/volunteer
 https://thelightuponlight.org/donate
+https://thelightuponlight.org/privacy
+https://thelightuponlight.org/terms
 https://thelightuponlight.org/contact
 https://thelightuponlight.org/contact/appointment
 https://thelightuponlight.org/blog

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { PayPalScriptProvider } from "@paypal/react-paypal-js";
+import { useSearchParams } from "react-router-dom";
 import {
   CheckCircle2,
   ChevronLeft,
@@ -16,7 +16,7 @@ import { PAGE_SEO } from "../data/seo";
 import Footer from "../components/Footer";
 import { siteImages } from "../assets/siteImages";
 import { resolveMediaUrl } from "../lib/publicUrl";
-import PayPalDonateButtons from "../components/PayPalDonateButtons";
+import StripeDonateButton from "../components/StripeDonateButton";
 import DonationThankYouModal from "../components/DonationThankYouModal";
 import {
   sendDonationThankYouEmail,
@@ -106,6 +106,7 @@ const palette = {
 type Frequency = "monthly" | "onetime";
 
 export default function DonatePage() {
+  const [searchParams, setSearchParams] = useSearchParams();
   const [frequency, setFrequency] = useState<Frequency>("monthly");
   const [selectedAmount, setSelectedAmount] = useState<number>(MONTHLY_AMOUNTS[1]);
   const [customAmount, setCustomAmount] = useState<string>("");
@@ -124,7 +125,6 @@ export default function DonatePage() {
 
   const canDonate = finalAmount >= 1;
   const activeStory = DONOR_STORIES[activeStoryIndex];
-  const paypalClientId = import.meta.env.VITE_PAYPAL_CLIENT_ID?.trim();
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -133,27 +133,73 @@ export default function DonatePage() {
     return () => clearInterval(interval);
   }, []);
 
-  const handleDonationSuccess = async (receipt: DonationReceipt) => {
-    setPaymentError(null);
-    setThankYou(receipt);
-    setEmailStatus("sending");
-    const sent = await sendDonationThankYouEmail(receipt);
-    setEmailStatus(sent ? "sent" : "failed");
-  };
+  useEffect(() => {
+    const canceled = searchParams.get("canceled");
+    if (canceled === "1") {
+      setPaymentError("Checkout was cancelled before the donation was completed.");
+      setSearchParams({}, { replace: true });
+      return;
+    }
+
+    const success = searchParams.get("success");
+    const sessionId = searchParams.get("session_id");
+    if (success !== "1" || !sessionId) return;
+
+    let cancelled = false;
+    (async () => {
+      try {
+        const response = await fetch(
+          `/api/checkout-session?session_id=${encodeURIComponent(sessionId)}`,
+        );
+        const data = (await response.json()) as {
+          amount?: number;
+          frequency?: Frequency;
+          payerName?: string;
+          payerEmail?: string;
+          transactionId?: string;
+          payment_status?: string;
+          error?: string;
+        };
+        if (!response.ok) {
+          throw new Error(data.error || "Could not confirm your donation.");
+        }
+        if (cancelled) return;
+
+        const receipt: DonationReceipt = {
+          amount: Number(data.amount) || 0,
+          frequency: data.frequency === "monthly" ? "monthly" : "onetime",
+          payerName: data.payerName || "Friend",
+          payerEmail: data.payerEmail || "",
+          transactionId: data.transactionId || sessionId,
+        };
+
+        setPaymentError(null);
+        setThankYou(receipt);
+        setEmailStatus("sending");
+        const sent = await sendDonationThankYouEmail(receipt);
+        if (!cancelled) setEmailStatus(sent ? "sent" : "failed");
+      } catch (error) {
+        if (!cancelled) {
+          setPaymentError(
+            error instanceof Error
+              ? error.message
+              : "Could not confirm your donation. Please email Info@thelightuponlight.org if you were charged.",
+          );
+        }
+      } finally {
+        if (!cancelled) setSearchParams({}, { replace: true });
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [searchParams, setSearchParams]);
 
   return (
     <>
       <Seo {...PAGE_SEO.donate} />
       <Header variant="dark" />
-      <PayPalScriptProvider
-        options={{
-          clientId: paypalClientId ?? "",
-          currency: "USD",
-          intent: "capture",
-          components: "buttons",
-        }}
-        deferLoading={!paypalClientId}
-      >
       <div className="min-h-[calc(100dvh-56px)] sm:min-h-[calc(100dvh-64px)] lg:min-h-[calc(100dvh-72px)] font-sans flex flex-col bg-[#FAFCFF] selection:bg-violet-100 overflow-x-hidden">
 
       <main className="flex-1">
@@ -323,24 +369,23 @@ export default function DonatePage() {
 
                     {!canDonate && (
                       <p className="mb-2 text-center text-xs font-medium text-amber-700">
-                        Enter at least $1 to continue with PayPal.
+                        Enter at least $1 to continue with Stripe.
                       </p>
                     )}
 
-                    <div className="min-h-[120px]">
-                    <PayPalDonateButtons
-                      amount={finalAmount}
-                      frequency={frequency}
-                      disabled={!canDonate}
-                      onSuccess={handleDonationSuccess}
-                      onError={(message) => {
-                        if (message.includes("cancelled")) {
-                          setPaymentError(null);
-                          return;
-                        }
-                        setPaymentError(message);
-                      }}
-                    />
+                    <div className="min-h-[56px]">
+                      <StripeDonateButton
+                        amount={finalAmount}
+                        frequency={frequency}
+                        disabled={!canDonate}
+                        onError={(message) => {
+                          if (message.toLowerCase().includes("cancel")) {
+                            setPaymentError(null);
+                            return;
+                          }
+                          setPaymentError(message);
+                        }}
+                      />
                     </div>
 
                     {paymentError && (
@@ -349,12 +394,12 @@ export default function DonatePage() {
 
                     <p className="mt-2 text-center text-xs text-slate-400">
                       {frequency === "monthly"
-                        ? "PayPal will charge your selected monthly amount now. You can set up automatic renewals in your PayPal account after checkout."
+                        ? "Stripe will start your monthly gift today and renew it automatically. You can cancel anytime from Stripe’s receipt email."
                         : "Goes where help is needed most."}
                     </p>
                     <div className="mt-2 inline-flex items-center justify-center gap-2 mx-auto px-3 py-1 rounded-full bg-slate-50 border border-slate-100 text-[11px] text-slate-500">
                       <Lock size={12} className="text-sky-500" />
-                      Secure checkout powered by PayPal
+                      Secure checkout powered by Stripe
                     </div>
                   </div>
                 </div>
@@ -510,7 +555,6 @@ export default function DonatePage() {
         }}
       />
     </div>
-      </PayPalScriptProvider>
     </>
   );
 }

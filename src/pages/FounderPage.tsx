@@ -74,12 +74,6 @@ export default function FounderPage() {
                 >
                   About Light Upon Light
                 </Link>
-                <Link
-                  to="/press"
-                  className="inline-flex items-center rounded-full border border-slate-200 bg-white px-5 py-2.5 text-sm font-bold text-slate-800 hover:border-[#7107E7] transition-colors"
-                >
-                  Press kit
-                </Link>
               </div>
             </div>
           </div>

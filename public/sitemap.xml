@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thelightuponlight.org/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-10-17</lastmod>
   </url>
   <url>
     <loc>https://thelightuponlight.org/about</loc>
@@ -10,10 +10,6 @@
   </url>
   <url>
     <loc>https://thelightuponlight.org/about/ronahi-zebari</loc>
-    <lastmod>2026-09-11</lastmod>
-  </url>
-  <url>
-    <loc>https://thelightuponlight.org/press</loc>
     <lastmod>2026-09-11</lastmod>
   </url>
   <url>
@@ -51,6 +47,14 @@
   <url>
     <loc>https://thelightuponlight.org/donate</loc>
     <lastmod>2026-09-11</lastmod>
+  </url>
+  <url>
+    <loc>https://thelightuponlight.org/privacy</loc>
+    <lastmod>2026-10-17</lastmod>
+  </url>
+  <url>
+    <loc>https://thelightuponlight.org/terms</loc>
+    <lastmod>2026-10-17</lastmod>
   </url>
   <url>
     <loc>https://thelightuponlight.org/contact</loc>

@@ -5,7 +5,6 @@ const URL_LIST = [
   `${SITE}/`,
   `${SITE}/about`,
   `${SITE}/about/ronahi-zebari`,
-  `${SITE}/press`,
   `${SITE}/programs`,
   `${SITE}/donate`,
   `${SITE}/volunteer`,
@@ -39,7 +38,7 @@ async function main() {
   console.log("Manual next steps:");
   console.log("1. Google Search Console → add domain thelightuponlight.org → verify DNS TXT");
   console.log("2. Submit sitemap: https://thelightuponlight.org/sitemap.xml");
-  console.log("3. URL Inspection → Request indexing for homepage, /about, /programs, /donate, /press");
+  console.log("3. URL Inspection → Request indexing for homepage, /about, /programs, /donate");
   console.log("4. Bing Webmaster Tools → Import from GSC or add sitemap");
 }
 

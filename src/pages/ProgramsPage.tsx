@@ -29,7 +29,7 @@ export default function ProgramsPage() {
             <div className="w-1.5 h-1.5 rounded-full bg-violet-500" />
             Our Radiant Programs
           </div>
-          <h1 className="text-[1.75rem] sm:text-[2.25rem] md:text-[2.75rem] font-bold text-slate-900 tracking-tight leading-tight max-w-3xl">
+          <h1 className="text-[1.75rem] sm:text-[2rem] md:text-[36px] font-bold text-slate-900 tracking-tight leading-tight max-w-3xl">
             Our Radiant Programs
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-slate-500 font-medium mt-5 max-w-3xl leading-relaxed">
