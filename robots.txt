@@ -1,0 +1,11 @@
+# https://thelightuponlight.org/
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+
+Sitemap: https://thelightuponlight.org/sitemap.xml
+Sitemap: https://thelightuponlight.org/sitemap.txt
+
+# LLM / agent guidance
+# https://thelightuponlight.org/llms.txt
